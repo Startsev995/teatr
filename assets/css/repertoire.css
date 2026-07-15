@@ -1,0 +1,524 @@
+/* ========================================
+   СТРАНИЦА "РЕПЕРТУАР"
+   ======================================== */
+
+/* ----- ХЕДЕР ----- */
+.page-header-repertoire {
+    background: #94A8A0;
+    padding: 16px 0 0;
+    position: relative;
+}
+
+.header-top-repertoire {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 120px;
+}
+
+.header-top-repertoire .theater-name {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 14px;
+    color: #202020;
+}
+
+.header-top-repertoire .logo {
+    width: 50px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
+.header-top-repertoire .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-top-repertoire .header-actions .icon-btn {
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-top-repertoire .lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ui);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    cursor: pointer;
+    letter-spacing: 0.20px;
+}
+
+/* ----- НАВИГАЦИЯ ----- */
+.main-nav-repertoire {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 120px;
+    margin-top: 28px;
+}
+
+.main-nav-repertoire .nav-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-repertoire .nav-left .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+}
+
+.main-nav-repertoire .nav-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-repertoire .nav-right .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav-repertoire .nav-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.main-nav-repertoire .nav-center .page-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 62.4px;
+    color: #1D1D1D;
+}
+
+/* ----- ОРНАМЕНТ ----- */
+.ornament-wrapper-repertoire {
+    display: flex;
+    gap: 3px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* ----- ФИЛЬТРЫ (по центру) ----- */
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    margin-top: 65px;
+    padding: 0 120px;
+}
+
+.filter-tab {
+    padding: 16px 24px;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    background: transparent;
+}
+
+.filter-tab.active {
+    background: #151515;
+    color: #EFEFEF;
+}
+
+.filter-tab.inactive {
+    background: transparent;
+    color: #1E1E1E;
+    border: 1px solid #000000;
+}
+
+.filter-tab.inactive:hover {
+    background: #151515;
+    color: #EFEFEF;
+}
+
+/* ----- КОНТЕНТ ----- */
+.repertoire-content {
+    padding: 60px 120px 130px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.repertoire-content .performances-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* ----- КАРТОЧКИ СПЕКТАКЛЕЙ (через одну с фоном) ----- */
+.performance-card-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+.performance-card-link:hover {
+    text-decoration: none;
+}
+
+.performance-card-link:hover .btn-detail {
+    background: #333333;
+    color: var(--color-white);
+    border-color: #333333;
+}
+
+/* box-shadow при наведении на все карточки */
+.performance-card-link:hover .performance-card {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Карточки через одну с фоном */
+.performance-card-link:nth-child(odd) .performance-card {
+    background: var(--color-white);
+}
+
+.performance-card-link:nth-child(even) .performance-card {
+    background: transparent;
+}
+
+.performance-card {
+    padding: 32px;
+    margin-bottom: 0;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.performance-card.card-with-border {
+    border-radius: 4px;
+}
+
+.performance-card .card-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.performance-card .card-left {
+    display: flex;
+    align-items: stretch;
+    gap: 32px;
+    flex: 1;
+}
+
+.performance-card .card-image-wrapper {
+    position: relative;
+    width: 176px;
+    height: 124px;
+    flex-shrink: 0;
+}
+
+.performance-card .card-image-wrapper .card-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #D9D9D9;
+}
+
+.performance-card .card-image-wrapper .badge-premiere {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: var(--color-primary);
+    padding: 8px;
+    color: var(--color-white);
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: uppercase;
+    line-height: 12px;
+}
+
+.performance-card .card-info {
+    padding: 16px 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.performance-card .card-info .play-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 28px;
+    color: var(--color-text-default);
+}
+
+.performance-card .card-info .play-subtitle {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--color-text-tertiary);
+}
+
+.performance-card .card-info .play-author {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+    color: var(--color-text-secondary);
+    margin-top: 8px;
+}
+
+.performance-card .card-info .play-author .age-rating {
+    color: var(--color-text-tertiary);
+}
+
+.performance-card .card-info .play-meta {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+}
+
+.performance-card .card-info .play-meta .meta-tag {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-secondary);
+    padding-right: 8px;
+    border-right: 1px solid rgba(15.64, 15.64, 15.64, 0.20);
+}
+
+.performance-card .card-info .play-meta .meta-tag:last-child {
+    border-right: none;
+    padding-right: 0;
+}
+
+/* ----- КНОПКИ ----- */
+.performance-card .card-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 16px 0;
+    min-width: 141px;
+    gap: 8px;
+}
+
+.performance-card .card-actions .price {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+    color: var(--color-text-default);
+    text-align: right;
+}
+
+/* Кнопка "подробнее" */
+.btn-detail {
+    display: inline-block;
+    align-self: stretch;
+    padding: 10px 16px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--color-text-default);
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Кнопка "купить билет" как отдельная ссылка */
+.btn-buy-link {
+    display: inline-block;
+    text-decoration: none;
+    align-self: stretch;
+}
+
+.btn-buy-link .btn-theater {
+    width: 100%;
+}
+
+.btn-buy-link:hover .btn-theater {
+    opacity: 0.85;
+}
+
+/* Карточка с датой (для спектаклей с ближайшим показом) */
+.performance-card .card-date-block {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.performance-card .card-date-block .card-date {
+    min-width: 140px;
+    padding: 12px 0 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.performance-card .card-date-block .card-date .date-day {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 28px;
+    color: var(--color-text-default);
+    height: 40px;
+}
+
+.performance-card .card-date-block .card-date .date-time {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+    color: var(--color-text-default);
+}
+
+.performance-card .card-date-block .card-date .date-weekday {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-secondary);
+}
+
+/* ----- СКРЫТИЕ КАРТОЧЕК ПО ФИЛЬТРУ ----- */
+.performance-card-link.hidden {
+    display: none;
+}
+
+/* ----- АДАПТИВ ----- */
+@media (max-width: 1200px) {
+    .header-top-repertoire,
+    .main-nav-repertoire {
+        padding: 0 40px;
+    }
+    .filter-tabs {
+        padding: 0 40px;
+    }
+    .repertoire-content {
+        padding: 40px 40px 130px;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-nav-repertoire {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    .main-nav-repertoire .nav-left,
+    .main-nav-repertoire .nav-right {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .header-top-repertoire {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        padding: 10px 20px;
+    }
+    .main-nav-repertoire .nav-center .page-title {
+        font-size: 36px;
+        line-height: 44px;
+    }
+    .performance-card .card-body {
+        flex-direction: column;
+    }
+    .performance-card .card-left {
+        flex-wrap: wrap;
+    }
+    .performance-card .card-actions {
+        align-items: flex-start;
+        padding-left: 0;
+    }
+    .performance-card .card-date-block {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .repertoire-content {
+        padding: 30px 20px 130px;
+    }
+    .main-nav-repertoire .nav-center .page-title {
+        font-size: 28px;
+        line-height: 34px;
+    }
+    .filter-tabs {
+        padding: 0 20px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .filter-tab {
+        padding: 12px 16px;
+        font-size: 12px;
+    }
+    .performance-card .card-image-wrapper {
+        width: 100%;
+        height: auto;
+    }
+    .performance-card {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-top-repertoire,
+    .main-nav-repertoire {
+        padding: 0 15px;
+    }
+    .filter-tabs {
+        padding: 0 15px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .filter-tab {
+        text-align: center;
+    }
+    .main-nav-repertoire .nav-center .page-title {
+        font-size: 24px;
+        line-height: 30px;
+    }
+    .performance-card .card-left {
+        gap: 16px;
+    }
+    .performance-card .card-date-block {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

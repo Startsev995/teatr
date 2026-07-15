@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зрителям — Национальный музыкально-драматический театр Республики Коми</title>
+
+    <meta name="description" content="Информация для зрителей: билеты, льготы, возврат билетов, вопросы и ответы." />
+
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/common.css" />
+    <link rel="stylesheet" href="assets/css/zritelyam.css" />
+</head>
+<body>
+
+    <!-- ============================================================
+    ХЕДЕР
+    ============================================================ -->
+    <header class="page-header-zritelyam">
+        <div class="header-top-zritelyam">
+            <div class="theater-name">
+                Коми Республикаса<br />
+                вужвойтырлöн <br />
+                шылада-драмаа театр
+            </div>
+            <img class="logo" src="https://placehold.co/68x59" alt="Логотип театра" />
+            <div class="header-actions">
+                <div class="icon-btn icon-search">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M15.5 14H14.71L14.43 13.73C15.41 12.59 16 11.11 16 9.5C16 5.91 13.09 3 9.5 3S3 5.91 3 9.5S5.91 16 9.5 16C11.11 16 12.59 15.41 13.73 14.43L14 14.71V15.5L19 20.49L20.49 19L15.5 14ZM9.5 14C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5S14 7.01 14 9.5S11.99 14 9.5 14Z" fill="#1E1E1E"/>
+                    </svg>
+                </div>
+                <div class="icon-btn icon-view">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 6C11.4477 6 11 6.44772 11 7C11 7.55228 11.4477 8 12 8C12.5523 8 13 7.55228 13 7C13 6.44772 12.5523 6 12 6Z" fill="#1E1E1E"/>
+                        <path d="M20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V6H20V18Z" fill="#1E1E1E"/>
+                    </svg>
+                </div>
+                <div class="lang-switch">
+                    <span>RU</span>
+                    <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                        <path d="M5 6L0 0H10L5 6Z" fill="#56655E"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav-zritelyam">
+            <div class="nav-left">
+                <span class="nav-item">Афиша</span>
+                <span class="nav-item">Репертуар</span>
+                <span class="nav-item">Люди театра</span>
+            </div>
+
+            <div class="nav-center">
+                <h1 class="page-title">ЗРИТЕЛЯМ</h1>
+                <button class="btn-theater btn-appeal" onclick="alert('Написать обращение')">написать обращение</button>
+            </div>
+
+            <div class="nav-right">
+                <span class="nav-item">
+                    Зрителям
+                    <span class="dropdown-arrow">
+                        <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                            <path d="M5 6L0 0H10L5 6Z" fill="#56655E"/>
+                        </svg>
+                    </span>
+                </span>
+                <span class="nav-item">
+                    О театре
+                    <span class="dropdown-arrow">
+                        <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+                            <path d="M5 6L0 0H10L5 6Z" fill="#56655E"/>
+                        </svg>
+                    </span>
+                </span>
+                <span class="nav-item">Контакты</span>
+            </div>
+        </nav>
+
+        <div class="ornament-wrapper-zritelyam">
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+            <span class="ornament-bar"></span><span class="ornament-bar"></span>
+        </div>
+    </header>
+
+    <!-- ============================================================
+    ОСНОВНОЙ КОНТЕНТ
+    ============================================================ -->
+    <main class="main-content-zritelyam">
+
+        <!-- ==========================================================
+        БОКОВОЕ МЕНЮ (слева)
+        ========================================================== -->
+        <aside class="sidebar-zritelyam">
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#" class="sidebar-link active" data-tab="tickets">Билеты и льготы</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="hall">схема зала</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="faq">вопросы и ответы</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="services">Услуги и аренда</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="accessibility">доступность</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="return">возврат билетов</a></li>
+                    <li><a href="#" class="sidebar-link" data-tab="rules">правила посещения</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- ==========================================================
+        КОНТЕНТ ТАБОВ (центр)
+        ========================================================== -->
+        <div class="tab-content-wrapper">
+
+            <!-- ==========================================================
+            ТАБ 1: БИЛЕТЫ И ЛЬГОТЫ
+            ========================================================== -->
+            <section class="tab-content active" id="tab-tickets">
+
+                <!-- Прейскурант -->
+                <div class="price-block">
+                    <div class="price-cards">
+                        <!-- Премьеры -->
+                        <div class="price-card">
+                            <div class="price-card-header">
+                                <span class="price-card-title">Премьеры*</span>
+                                <img class="price-card-logo" src="https://placehold.co/26x28" alt="logo" />
+                            </div>
+                            <div class="price-card-body">
+                                <div class="price-row"><span>1–10 ряд:</span><span>700 ₽</span></div>
+                                <div class="price-row"><span>11–15 ряд</span><span>600 ₽</span></div>
+                                <div class="price-row"><span>16–18 ряд:</span><span>550 ₽</span></div>
+                            </div>
+                            <div class="price-card-footer">
+                                <span class="price-note">* Премьерными считаются первые 5 показов спектакля</span>
+                            </div>
+                        </div>
+
+                        <!-- Вечерние спектакли -->
+                        <div class="price-card">
+                            <div class="price-card-header">
+                                <span class="price-card-title">Вечерние спектакли</span>
+                            </div>
+                            <div class="price-card-body">
+                                <div class="price-row"><span>1–10 ряд:</span><span>500 ₽</span></div>
+                                <div class="price-row"><span>11–15 ряд</span><span>400 ₽</span></div>
+                                <div class="price-row"><span>16–18 ряд:</span><span>350 ₽</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Детские спектакли -->
+                        <div class="price-card">
+                            <div class="price-card-header">
+                                <span class="price-card-title">Детские спектакли</span>
+                            </div>
+                            <div class="price-card-body">
+                                <div class="price-row"><span>1–10 ряд:</span><span>400 ₽</span></div>
+                                <div class="price-row"><span>11–15 ряд</span><span>350 ₽</span></div>
+                                <div class="price-row"><span>16–18 ряд:</span><span>300 ₽</span></div>
+                            </div>
+                            <div class="price-card-footer">
+                                <div class="price-row"><span>Посещение группой</span><span>200 ₽</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Льготы -->
+                <div class="benefits-block">
+                    <!-- Бесплатно -->
+                    <div class="benefit-row">
+                        <div class="benefit-label-col">
+                            <span class="benefit-label">Бесплатно</span>
+                        </div>
+                        <div class="benefit-content-col">
+                            <p class="benefit-desc">Дети до 3 лет — без предоставления отдельного места (в сопровождении взрослого).</p>
+                            <p class="benefit-desc">Участники СВО и их семьи — на все репертуарные спектакли.</p>
+                        </div>
+                    </div>
+
+                    <!-- Спеццена -->
+                    <div class="benefit-row">
+                        <div class="benefit-label-col">
+                            <span class="benefit-label">Спеццена</span>
+                            <p class="benefit-sub">Фиксированная стоимость</p>
+                        </div>
+                        <div class="benefit-content-col">
+                            <ul class="benefit-list">
+                                <li>Члены Союза театральных деятелей (СТД) — при предъявлении членского билета СТД Коми</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Скидка 50% -->
+                    <div class="benefit-row">
+                        <div class="benefit-label-col">
+                            <span class="benefit-label">Скидка 50%</span>
+                            <p class="benefit-sub">На все места, кроме премьерных показов</p>
+                        </div>
+                        <div class="benefit-content-col">
+                            <ul class="benefit-list">
+                                <li>Студенты (очная форма)</li>
+                                <li>Многодетные семьи</li>
+                                <li>Ветераны (ВОВ, локальных войн) и инвалиды.</li>
+                                <li>Военнослужащие (срочная служба).</li>
+                                <li>Воспитанники детских домов и интернатов.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button class="btn-theater btn-outline-dark btn-full-price" onclick="alert('Скачать прейскурант')">
+                        полный прейскурант стоимости билетов и услуг
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <rect x="2" y="2" width="12" height="12" rx="1" stroke="#1E1E1E" stroke-width="1.33"/>
+                            <path d="M8 5V11M8 11L10 9M8 11L6 9" stroke="#1E1E1E" stroke-width="1.33" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+
+                    <p class="benefits-note">
+                        *Скидки действуют только на собственные спектакли театра (не на гастроли сторонних групп).<br/>
+                        Скидки не распространяются на премьеры и целевые показы.<br/>
+                        Для получения льготы обязательно предъявите подтверждающий документ в кассе.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- ==========================================================
+            ТАБ 2: ВОЗВРАТ БИЛЕТОВ
+            ========================================================== -->
+            <section class="tab-content" id="tab-return">
+
+                <div class="return-block">
+
+                    <!-- Срок обращения -->
+                    <div class="return-card">
+                        <div class="return-card-inner">
+                            <div class="return-card-left">
+                                <h3 class="return-title">Срок обращения</h3>
+                                <p class="return-subtitle">Сумма возврата зависит от того, сколько дней осталось до спектакля:</p>
+                            </div>
+                            <div class="return-card-right">
+                                <div class="return-table">
+                                    <div class="return-row"><span>10 дней и более</span><span>100% стоимости</span></div>
+                                    <div class="return-row"><span>5 – 9 дней</span><span>50% стоимости</span></div>
+                                    <div class="return-row"><span>3 – 4 дня</span><span>30% стоимости</span></div>
+                                    <div class="return-row return-row-danger"><span>Менее 3 дней</span><span>Возврат не производится</span></div>
+                                </div>
+                                <div class="return-note">
+                                    Если спектакль <strong>отменен, заменен или перенесен</strong><br/>
+                                    по инициативе театра — возвращается 100% стоимости.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Информационные блоки -->
+                    <div class="return-info-grid">
+                        <!-- Как оформить возврат -->
+                        <div class="return-info-item">
+                            <div class="return-info-label">
+                                <h4>Как оформить возврат</h4>
+                            </div>
+                            <div class="return-info-content">
+                                <p>Для возврата билетов, купленных в кассе, необходимо прийти лично.</p>
+                                <p class="return-address"><strong>ул. Бабушкина, 4</strong></p>
+                            </div>
+                        </div>
+
+                        <!-- Что взять с собой -->
+                        <div class="return-info-item">
+                            <div class="return-info-label">
+                                <h4>Что взять с собой</h4>
+                            </div>
+                            <div class="return-info-content">
+                                <p>Оригинал билета и кассовый чек (билет должен быть целым, без повреждений).<br/>
+                                Паспорт (нужен оригинал и копия).<br/>
+                                Заявление на возврат (заполняется на месте).</p>
+                            </div>
+                        </div>
+
+                        <!-- Важно знать -->
+                        <div class="return-info-item">
+                            <div class="return-info-label">
+                                <h4>Важно знать:</h4>
+                            </div>
+                            <div class="return-info-content">
+                                <p>Деньги возвращаются тем же способом, которым была совершена покупка. Если платили картой — деньги вернутся на ту же карту.</p>
+                                <p>Театр рассматривает заявление 10 дней, после чего возврат осуществляется в течение 30 дней.</p>
+                                <p>Если вы пропустили спектакль или опоздали на него, билет обмену и возврату не подлежит.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-theater btn-outline-dark btn-return-pdf" onclick="alert('Скачать PDF')">
+                        Полные правила возврата билетов PDF
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <rect x="2" y="2" width="12" height="12" rx="1" stroke="#1E1E1E" stroke-width="1.33"/>
+                            <path d="M8 5V11M8 11L10 9M8 11L6 9" stroke="#1E1E1E" stroke-width="1.33" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- ==========================================================
+            ТАБ 3: ВОПРОСЫ И ОТВЕТЫ
+            ========================================================== -->
+            <section class="tab-content" id="tab-faq">
+
+                <div class="faq-block">
+                    <div class="faq-item open">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Необходимо ли печатать электронные билеты?</span>
+                            <span class="faq-toggle">−</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Достаточно предъявить электронный билет на смартфоне, главное, чтобы читался штрих-код и были видны дата, ряд и место (при автоматизированном процессе контроля билетов на входе на мероприятие Вам необходимо предъявить электронный билет контролеру для проверки подлинности билета, а также его погашения через считывание штрих-кода или введения номера билета в автоматизированное устройство контроля билетов)</p>
+                            <p><strong>При желании Вы можете воспользоваться распечатанным электронным билетом.</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>На какие спектакли действуют льготы для пенсионеров и студентов?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Льготы действуют на все репертуарные спектакли театра, кроме премьерных показов (первые 5 показов). Для получения льготы необходимо предъявить подтверждающий документ в кассе.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Можно ли забронировать билеты перед покупкой?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Да, вы можете забронировать билеты по телефону кассы +7 (8212) 28-64-94. Бронирование действует в течение 1 часа.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Взимается ли процент за покупку билета онлайн?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Нет, при покупке билетов онлайн на нашем сайте комиссия не взимается. Вы платите только стоимость билета.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Как вернуть билеты, купленные онлайн на сайте?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Для возврата билетов, купленных онлайн, необходимо обратиться в кассу театра с паспортом и распечатанным электронным билетом. Возврат производится в соответствии с правилами возврата.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFaq(this)">
+                            <span>Где вы находитесь?</span>
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Мы находимся по адресу: 167000, Республика Коми, г. Сыктывкар, ул. Бабушкина, 4.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- ==========================================================
+            ЗАГЛУШКИ ДЛЯ НЕАКТИВНЫХ ТАБОВ
+            ========================================================== -->
+            <section class="tab-content" id="tab-hall">
+                <div class="tab-placeholder">
+                    <h2>Схема зала</h2>
+                    <p>Раздел находится в разработке</p>
+                    <div class="placeholder-icon">🎭</div>
+                </div>
+            </section>
+
+            <section class="tab-content" id="tab-services">
+                <div class="tab-placeholder">
+                    <h2>Услуги и аренда</h2>
+                    <p>Раздел находится в разработке</p>
+                    <div class="placeholder-icon">🎭</div>
+                </div>
+            </section>
+
+            <section class="tab-content" id="tab-accessibility">
+                <div class="tab-placeholder">
+                    <h2>Доступность</h2>
+                    <p>Раздел находится в разработке</p>
+                    <div class="placeholder-icon">🎭</div>
+                </div>
+            </section>
+
+            <section class="tab-content" id="tab-rules">
+                <div class="tab-placeholder">
+                    <h2>Правила посещения</h2>
+                    <p>Раздел находится в разработке</p>
+                    <div class="placeholder-icon">🎭</div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ==========================================================
+        САЙДБАР С КАССОЙ (справа) - ОБЩИЙ ДЛЯ ВСЕХ ТАБОВ
+        ========================================================== -->
+        <aside class="ticket-sidebar">
+            <div class="ticket-sidebar-card">
+                <div class="ticket-sidebar-header">
+                    <span class="ticket-sidebar-label">онлайн:</span>
+                    <div class="ticket-sidebar-icon"></div>
+                </div>
+                <p class="ticket-sidebar-text">Билеты онлайн через Quick Tickets</p>
+                <button class="btn-theater btn-primary-red btn-buy-ticket" onclick="window.location.href='buy-ticket.html'">купить билет</button>
+            </div>
+
+            <div class="ticket-sidebar-card">
+                <div class="ticket-sidebar-header">
+                    <span class="ticket-sidebar-label">Касса:</span>
+                </div>
+                <div class="ticket-sidebar-schedule">
+                    <div class="schedule-row"><span class="schedule-day">Пн</span><span class="schedule-status">выходной</span></div>
+                    <div class="schedule-row"><span class="schedule-day">Вт-Вск</span><span class="schedule-time">12:00 — 18:00</span></div>
+                </div>
+                <p class="ticket-sidebar-phone">+7 (8212) 28-64-94,  <br/>+7 (8212) 24-89-04</p>
+            </div>
+
+            <div class="ticket-sidebar-note">
+                Убедительно просим перед оформлением заказа внимательно ознакомиться с <a href="#">Правилами покупки билетов и порядком допуска на мероприятие</a>
+            </div>
+
+            <img class="ticket-sidebar-logo" src="https://placehold.co/118x40" alt="Quick Tickets" />
+        </aside>
+
+    </main>
+
+    <!-- ============================================================
+    ПАРТНЕРЫ
+    ============================================================ -->
+    <section class="partners-section">
+        <div class="partners-grid">
+            <img class="partner-logo" src="https://placehold.co/87x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/178x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/104x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/135x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/149x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/121x86" alt="Партнер" />
+            <img class="partner-logo" src="https://placehold.co/128x86" alt="Партнер" />
+        </div>
+    </section>
+
+    <!-- ============================================================
+    ФУТЕР
+    ============================================================ -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-row">
+
+                <div class="footer-col footer-col-logo">
+                    <img src="https://placehold.co/86x86" alt="Логотип" class="footer-logo" />
+                    <p class="footer-copyright">© 2025 ГБУ РК «Национальный музыкально-драматический театр Республики Коми»</p>
+                    <button class="btn-theater btn-outline-white footer-btn" style="border-color: #757575; color: #F3F3F3;" onclick="window.location.href='index.html'">Афиша и билеты</button>
+                </div>
+
+                <div class="footer-col footer-col-menu">
+                    <h4 class="footer-heading">афиша</h4>
+                    <h4 class="footer-heading" style="margin-top: 24px;">репертуар</h4>
+                    <h4 class="footer-heading" style="margin-top: 24px;">Люди театра</h4>
+                </div>
+
+                <div class="footer-col footer-col-menu">
+                    <h4 class="footer-heading">О театре</h4>
+                    <a href="#" class="footer-link">Новости</a>
+                    <a href="#" class="footer-link">История</a>
+                    <a href="#" class="footer-link">Проекты</a>
+                    <a href="#" class="footer-link">Руководство</a>
+                    <a href="#" class="footer-link">Документы</a>
+                    <a href="#" class="footer-link">Контакты</a>
+                </div>
+
+                <div class="footer-col footer-col-menu">
+                    <h4 class="footer-heading">зрителям</h4>
+                    <a href="#" class="footer-link">Покупка билетов</a>
+                    <a href="#" class="footer-link">Прайс и услуги</a>
+                    <a href="#" class="footer-link">Доступность</a>
+                    <a href="#" class="footer-link">Возврат билетов</a>
+                    <a href="#" class="footer-link">Льготы</a>
+                    <a href="#" class="footer-link">Правила посещения</a>
+                </div>
+
+                <div class="footer-col footer-col-cassa">
+                    <h4 class="footer-heading">Касса</h4>
+                    <p class="footer-contact">Вт — Вс: 12:00 — 18:00<br />Пн: Выходной</p>
+                    <p class="footer-contact">8 (8212) 28-64-94</p>
+                </div>
+
+                <div class="footer-col footer-col-contacts">
+                    <h4 class="footer-heading">Контакты</h4>
+                    <p class="footer-contact">8 (8212) 28-64-64</p>
+                    <p class="footer-contact footer-contact-underline">komifolk@yandex.ru</p>
+                    <p class="footer-contact">167000, Республика Коми, <br />г. Сыктывкар, ул. Бабушкина, 4</p>
+
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#304E42"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.411 6.672c-.127.581-.475.727-.962.453l-2.646-1.951-1.277 1.229c-.141.141-.259.259-.531.259l.188-2.689 4.892-4.419c.213-.188-.047-.29-.329-.094l-6.043 3.808-2.604-.813c-.563-.188-.573-.563.125-.833l10.17-3.918c.469-.188.879.125.705.796z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#304E42"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.411 6.672c-.127.581-.475.727-.962.453l-2.646-1.951-1.277 1.229c-.141.141-.259.259-.531.259l.188-2.689 4.892-4.419c.213-.188-.047-.29-.329-.094l-6.043 3.808-2.604-.813c-.563-.188-.573-.563.125-.833l10.17-3.918c.469-.188.879.125.705.796z"/></svg>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="#304E42"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161l-1.411 6.672c-.127.581-.475.727-.962.453l-2.646-1.951-1.277 1.229c-.141.141-.259.259-.531.259l.188-2.689 4.892-4.419c.213-.188-.047-.29-.329-.094l-6.043 3.808-2.604-.813c-.563-.188-.573-.563.125-.833l10.17-3.918c.469-.188.879.125.705.796z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+    СКРИПТЫ
+    ============================================================ -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/scripts.js"></script>
+
+</body>
+</html>

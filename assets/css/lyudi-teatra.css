@@ -1,0 +1,413 @@
+/* ========================================
+   СТРАНИЦА "ЛЮДИ ТЕАТРА"
+   ======================================== */
+
+/* ----- ХЕДЕР ----- */
+.page-header-lyudi-teatra {
+    background: #94A8A0;
+    padding: 16px 0 0;
+    position: relative;
+}
+
+.header-top-lyudi-teatra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+    height: 59px;
+}
+
+.header-top-lyudi-teatra .theater-name {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 14px;
+    color: #202020;
+}
+
+.header-top-lyudi-teatra .logo {
+    width: 68px;
+    height: 59px;
+    flex-shrink: 0;
+}
+
+.header-top-lyudi-teatra .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-top-lyudi-teatra .header-actions .icon-btn {
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-top-lyudi-teatra .lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ui);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    cursor: pointer;
+    letter-spacing: 0.20px;
+}
+
+/* ----- НАВИГАЦИЯ ----- */
+.main-nav-lyudi-teatra {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 120px;
+    margin-top: 28px;
+}
+
+.main-nav-lyudi-teatra .nav-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-lyudi-teatra .nav-left .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+}
+
+.main-nav-lyudi-teatra .nav-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-lyudi-teatra .nav-right .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav-lyudi-teatra .nav-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 21px;
+}
+
+.main-nav-lyudi-teatra .nav-center .page-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 62.4px;
+    color: #1D1D1D;
+}
+
+.btn-appeal {
+    background: var(--color-primary);
+    color: #CEE0D9;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-appeal:hover {
+    opacity: 0.85;
+}
+
+/* ----- ОРНАМЕНТ ----- */
+.ornament-wrapper-lyudi-teatra {
+    display: flex;
+    gap: 3px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* ----- ОСНОВНОЙ КОНТЕНТ ----- */
+.main-content-lyudi-teatra {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 120px 80px;
+}
+
+/* ----- ФИЛЬТРЫ (по центру) ----- */
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 66px;
+}
+
+.filter-tab {
+    padding: 16px 24px;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    background: transparent;
+}
+
+.filter-tab.active {
+    background: #151515;
+    color: #EFEFEF;
+}
+
+.filter-tab.inactive {
+    background: transparent;
+    color: #1E1E1E;
+    border: 1px solid #000000;
+}
+
+.filter-tab.inactive:hover {
+    background: #151515;
+    color: #EFEFEF;
+}
+
+.filter-tab:not(:first-child) {
+    border-left: none;
+}
+
+/* ----- КОНТЕНТ ----- */
+.people-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.people-section {
+    display: none;
+}
+
+.people-section.active {
+    display: block;
+}
+
+/* ----- СЕТКА ЛЮДЕЙ ----- */
+.people-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+    justify-content: center;
+}
+
+.people-row:last-child {
+    margin-bottom: 0;
+}
+
+.person-card {
+    width: 208px;
+    flex-shrink: 0;
+}
+
+.person-image {
+    width: 100%;
+    height: 268px;
+    object-fit: cover;
+    border-radius: 4px;
+    background: #D9D9D9;
+}
+
+.person-info {
+    margin-top: 12px;
+}
+
+.person-name {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--color-text-default);
+}
+
+.person-role {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 14px;
+    color: var(--color-text-secondary);
+    margin-top: 4px;
+}
+
+/* ----- ПЛЕЙСХОЛДЕР ----- */
+.tab-placeholder {
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--color-white);
+    border-radius: 4px;
+}
+
+.tab-placeholder h2 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38.4px;
+    color: var(--color-text-default);
+    margin-bottom: 16px;
+}
+
+.tab-placeholder p {
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: var(--color-text-tertiary);
+}
+
+.placeholder-icon {
+    font-size: 64px;
+    margin-top: 24px;
+}
+
+/* ==========================================================
+   ПАРТНЕРЫ
+   ========================================================== */
+.partners-section {
+    padding: 48px 0;
+    background: var(--color-bg);
+}
+
+.partners-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 120px;
+}
+
+.partners-grid .partner-logo {
+    mix-blend-mode: multiply;
+    opacity: 0.8;
+    object-fit: contain;
+}
+
+/* ==========================================================
+   АДАПТИВ
+   ========================================================== */
+@media (max-width: 1200px) {
+    .main-content-lyudi-teatra {
+        padding: 40px 40px 80px;
+    }
+    .partners-grid {
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-content-lyudi-teatra {
+        padding: 30px 20px 60px;
+    }
+
+    .people-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .person-card {
+        width: 180px;
+    }
+
+    .person-image {
+        height: 230px;
+    }
+
+    .filter-tabs {
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: center;
+    }
+
+    .filter-tab {
+        padding: 12px 20px;
+        font-size: 12px;
+    }
+
+    .partners-grid {
+        justify-content: center;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content-lyudi-teatra {
+        padding: 20px 15px 40px;
+    }
+
+    .header-top-lyudi-teatra,
+    .main-nav-lyudi-teatra {
+        padding: 0 15px;
+    }
+
+    .main-nav-lyudi-teatra .nav-center .page-title {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .person-card {
+        width: 150px;
+    }
+
+    .person-image {
+        height: 190px;
+    }
+
+    .person-name {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .person-role {
+        font-size: 12px;
+    }
+
+    .filter-tabs {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-tab {
+        text-align: center;
+    }
+
+    .partners-grid {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .person-card {
+        width: 140px;
+    }
+
+    .person-image {
+        height: 180px;
+    }
+
+    .people-row {
+        gap: 16px;
+    }
+}

@@ -1,0 +1,942 @@
+/* ========================================
+   СТРАНИЦА "ЗРИТЕЛЯМ"
+   ======================================== */
+
+/* ----- ХЕДЕР ----- */
+.page-header-zritelyam {
+    background: #94A8A0;
+    padding: 16px 0 0;
+    position: relative;
+}
+
+.header-top-zritelyam {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+    height: 59px;
+}
+
+.header-top-zritelyam .theater-name {
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 14px;
+    color: #202020;
+}
+
+.header-top-zritelyam .logo {
+    width: 68px;
+    height: 59px;
+    flex-shrink: 0;
+}
+
+.header-top-zritelyam .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header-top-zritelyam .header-actions .icon-btn {
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-top-zritelyam .lang-switch {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ui);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 24px;
+    cursor: pointer;
+    letter-spacing: 0.20px;
+}
+
+/* ----- НАВИГАЦИЯ ----- */
+.main-nav-zritelyam {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 0 120px;
+    margin-top: 28px;
+}
+
+.main-nav-zritelyam .nav-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-zritelyam .nav-left .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+}
+
+.main-nav-zritelyam .nav-right {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 10px;
+}
+
+.main-nav-zritelyam .nav-right .nav-item {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-default);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.main-nav-zritelyam .nav-center {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 21px;
+}
+
+.main-nav-zritelyam .nav-center .page-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 52px;
+    line-height: 62.4px;
+    color: #1D1D1D;
+}
+
+.btn-appeal {
+    background: var(--color-primary);
+    color: #CEE0D9;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-appeal:hover {
+    opacity: 0.85;
+}
+
+/* ----- ОРНАМЕНТ ----- */
+.ornament-wrapper-zritelyam {
+    display: flex;
+    gap: 3px;
+    overflow: hidden;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* ----- ОСНОВНОЙ КОНТЕНТ ----- */
+.main-content-zritelyam {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 40px 120px 80px;
+    display: flex;
+    gap: 54px;
+    align-items: flex-start;
+}
+
+/* ----- БОКОВОЕ МЕНЮ (слева) ----- */
+.sidebar-zritelyam {
+    width: 200px;
+    flex-shrink: 0;
+    padding-top: 16px;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav ul li {
+    margin-bottom: 20px;
+}
+
+.sidebar-link {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-tertiary);
+    text-decoration: none;
+    display: block;
+    transition: color 0.3s ease;
+    cursor: pointer;
+    position: relative;
+    padding-left: 24px;
+}
+
+.sidebar-link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%) rotate(-45deg);
+    width: 12px;
+    height: 4px;
+    background: var(--color-primary);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.sidebar-link.active {
+    color: var(--color-text-default);
+}
+
+.sidebar-link.active::before {
+    opacity: 1;
+}
+
+.sidebar-link:hover {
+    color: var(--color-text-default);
+}
+
+/* ----- КОНТЕНТ ТАБОВ (центр) ----- */
+.tab-content-wrapper {
+    flex: 1;
+    min-width: 0;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ----- САЙДБАР С КАССОЙ (справа) ----- */
+.ticket-sidebar {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.ticket-sidebar-card {
+    background: var(--color-white);
+    padding: 16px;
+    border-radius: 4px;
+    margin-bottom: 28px;
+}
+
+.ticket-sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.ticket-sidebar-label {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    line-height: 14px;
+    color: var(--color-text-tertiary);
+}
+
+.ticket-sidebar-icon {
+    width: 37px;
+    height: 37px;
+    background: var(--color-bg);
+    border-radius: 50%;
+}
+
+.ticket-sidebar-text {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-default);
+    margin-bottom: 12px;
+}
+
+.ticket-sidebar-card .btn-buy-ticket {
+    width: 100%;
+}
+
+.ticket-sidebar-schedule {
+    margin-bottom: 12px;
+}
+
+.schedule-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+    padding: 4px 0;
+}
+
+.schedule-day {
+    color: var(--color-text-tertiary);
+}
+
+.schedule-status {
+    color: var(--color-accent);
+}
+
+.schedule-time {
+    color: var(--color-text-tertiary);
+}
+
+.ticket-sidebar-phone {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-default);
+}
+
+.ticket-sidebar-note {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16.8px;
+    color: var(--color-text-tertiary);
+    margin-bottom: 16px;
+}
+
+.ticket-sidebar-note a {
+    text-decoration: underline;
+    color: var(--color-text-tertiary);
+}
+
+.ticket-sidebar-logo {
+    width: 118px;
+    height: 40px;
+    mix-blend-mode: multiply;
+}
+
+/* ----- ПЛЕЙСХОЛДЕР ----- */
+.tab-placeholder {
+    text-align: center;
+    padding: 80px 20px;
+    background: var(--color-white);
+    border-radius: 4px;
+}
+
+.tab-placeholder h2 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 38.4px;
+    color: var(--color-text-default);
+    margin-bottom: 16px;
+}
+
+.tab-placeholder p {
+    font-family: var(--font-body);
+    font-size: 18px;
+    color: var(--color-text-tertiary);
+}
+
+.placeholder-icon {
+    font-size: 64px;
+    margin-top: 24px;
+}
+
+/* ==========================================================
+   ТАБ 1: БИЛЕТЫ И ЛЬГОТЫ
+   ========================================================== */
+
+/* Прейскурант */
+.price-block {
+    margin-bottom: 47px;
+}
+
+.price-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+}
+
+.price-card {
+    background: var(--color-white);
+    padding: 22px 17px 22px 17px;
+    border-radius: 4px;
+}
+
+.price-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.price-card-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--color-text-default);
+}
+
+.price-card-logo {
+    width: 26px;
+    height: 28px;
+}
+
+.price-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 14px;
+}
+
+.price-row span:first-child {
+    color: var(--color-text-tertiary);
+    font-weight: 500;
+}
+
+.price-row span:last-child {
+    color: var(--color-text-default);
+    font-weight: 500;
+    text-align: right;
+}
+
+.price-card-footer {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.price-card-footer .price-row span:first-child {
+    color: var(--color-text-tertiary);
+    font-weight: 500;
+}
+
+.price-card-footer .price-row span:last-child {
+    color: var(--color-text-default);
+    font-weight: 500;
+    text-align: right;
+}
+
+.price-note {
+    font-family: var(--font-body);
+    font-size: 12px;
+    line-height: 16.8px;
+    color: var(--color-text-tertiary);
+    font-weight: 400;
+}
+
+/* Льготы */
+.benefits-block {
+    background: var(--color-white);
+    padding: 32px;
+    border-radius: 4px;
+    margin-bottom: 40px;
+}
+
+.benefit-row {
+    display: flex;
+    gap: 35px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.benefit-row:last-of-type {
+    border-bottom: none;
+}
+
+.benefit-label-col {
+    width: 209px;
+    flex-shrink: 0;
+}
+
+.benefit-label {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--color-text-default);
+    display: block;
+}
+
+.benefit-sub {
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16.8px;
+    color: var(--color-text-tertiary);
+    margin-top: 4px;
+}
+
+.benefit-content-col {
+    flex: 1;
+}
+
+.benefit-desc {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-default);
+    margin-bottom: 8px;
+}
+
+.benefit-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.benefit-list li {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-default);
+    margin-bottom: 8px;
+    padding-left: 16px;
+    position: relative;
+}
+
+.benefit-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--color-primary);
+}
+
+.benefit-list li:last-child {
+    margin-bottom: 0;
+}
+
+.btn-full-price {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+    margin-top: 32px;
+    margin-bottom: 16px;
+}
+
+.benefits-note {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16.8px;
+    color: var(--color-text-tertiary);
+}
+
+/* ==========================================================
+   ТАБ 2: ВОЗВРАТ БИЛЕТОВ
+   ========================================================== */
+.return-block {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Срок обращения */
+.return-card {
+    background: var(--color-white);
+    padding: 25px 16px;
+    border-radius: 4px;
+    margin-bottom: 39px;
+}
+
+.return-card-inner {
+    display: flex;
+    gap: 64px;
+    align-items: flex-start;
+}
+
+.return-card-left {
+    width: 184px;
+    flex-shrink: 0;
+}
+
+.return-card-right {
+    flex: 1;
+}
+
+.return-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    color: var(--color-text-default);
+    margin-bottom: 4px;
+}
+
+.return-subtitle {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-tertiary);
+}
+
+.return-table {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.return-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 14px;
+}
+
+.return-row span:first-child {
+    color: var(--color-text-tertiary);
+    font-weight: 500;
+}
+
+.return-row span:last-child {
+    color: var(--color-text-default);
+    font-weight: 500;
+    text-align: right;
+}
+
+.return-row-danger span:first-child {
+    color: var(--color-accent);
+}
+
+.return-row-danger span:last-child {
+    color: var(--color-text-default);
+}
+
+.return-note {
+    background: var(--color-bg);
+    padding: 8px 16px;
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: #232323;
+}
+
+.return-note strong {
+    font-weight: 600;
+}
+
+/* Информационные блоки возврата */
+.return-info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.return-info-item {
+    display: flex;
+    gap: 64px;
+    align-items: flex-start;
+}
+
+.return-info-item .return-info-label {
+    width: 184px;
+    flex-shrink: 0;
+}
+
+.return-info-item .return-info-label h4 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--color-text-default);
+    margin: 0;
+}
+
+.return-info-item .return-info-content {
+    flex: 1;
+}
+
+.return-info-item .return-info-content p {
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-default);
+    margin-bottom: 8px;
+}
+
+.return-info-item .return-info-content p:last-child {
+    margin-bottom: 0;
+}
+
+.return-address {
+    font-weight: 600 !important;
+}
+
+.btn-return-pdf {
+    width: 100%;
+    justify-content: center;
+    padding: 12px;
+}
+
+/* ==========================================================
+   ТАБ 3: ВОПРОСЫ И ОТВЕТЫ
+   ========================================================== */
+.faq-block {
+    flex: 1;
+    min-width: 0;
+}
+
+.faq-item {
+    background: var(--color-white);
+    border-radius: 4px;
+    margin-bottom: 0;
+    overflow: hidden;
+    padding: 0 0 0 16px;
+}
+
+.faq-item:not(:last-child) {
+    border-bottom: 1px solid #D9D9D9;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px 16px 0;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    color: var(--color-text-default);
+    transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+    background: rgba(0, 0, 0, 0.02);
+}
+
+.faq-toggle {
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--color-text-tertiary);
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+    margin-left: 16px;
+}
+
+.faq-item.open .faq-toggle {
+    transform: rotate(45deg);
+}
+
+.faq-answer {
+    display: none;
+    padding: 0 24px 24px 0;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 19.6px;
+    color: var(--color-text-secondary);
+}
+
+.faq-answer p {
+    margin-bottom: 8px;
+}
+
+.faq-answer p:last-child {
+    margin-bottom: 0;
+}
+
+.faq-answer strong {
+    font-weight: 600;
+    color: var(--color-text-default);
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+/* ==========================================================
+   ПАРТНЕРЫ
+   ========================================================== */
+.partners-section {
+    padding: 48px 0;
+    background: var(--color-bg);
+}
+
+.partners-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 120px;
+}
+
+.partners-grid .partner-logo {
+    mix-blend-mode: multiply;
+    opacity: 0.8;
+    object-fit: contain;
+}
+
+/* ==========================================================
+   АДАПТИВ
+   ========================================================== */
+@media (max-width: 1200px) {
+    .main-content-zritelyam {
+        padding: 40px 40px 80px;
+        gap: 30px;
+    }
+    .partners-grid {
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 992px) {
+    .main-content-zritelyam {
+        flex-direction: column;
+        padding: 30px 20px 60px;
+        gap: 30px;
+    }
+
+    .sidebar-zritelyam {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .sidebar-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 16px;
+    }
+
+    .sidebar-nav ul li {
+        margin-bottom: 0;
+    }
+
+    .sidebar-link {
+        font-size: 12px;
+        padding-left: 18px;
+    }
+
+    .ticket-sidebar {
+        width: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .price-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .benefit-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .benefit-label-col {
+        width: 100%;
+    }
+
+    .return-card-inner {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .return-card-left {
+        width: 100%;
+    }
+
+    .return-info-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .return-info-item .return-info-label {
+        width: 100%;
+    }
+
+    .partners-grid {
+        justify-content: center;
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .price-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .ticket-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content-zritelyam {
+        padding: 20px 15px 40px;
+    }
+
+    .header-top-zritelyam,
+    .main-nav-zritelyam {
+        padding: 0 15px;
+    }
+
+    .main-nav-zritelyam .nav-center .page-title {
+        font-size: 28px;
+        line-height: 34px;
+    }
+
+    .price-card {
+        padding: 16px;
+    }
+
+    .benefits-block {
+        padding: 16px;
+    }
+
+    .return-card {
+        padding: 16px;
+    }
+
+    .faq-question {
+        font-size: 16px;
+        padding: 12px 16px 12px 0;
+    }
+
+    .faq-answer {
+        padding: 0 16px 16px 0;
+    }
+
+    .faq-item {
+        padding: 0 0 0 8px;
+    }
+
+    .partners-grid {
+        gap: 15px;
+    }
+}
