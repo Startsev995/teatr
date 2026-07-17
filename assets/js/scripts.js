@@ -1,6 +1,30 @@
 $(document).ready(function() {
 
     // ========================================
+    // ГЕРОЙ СЛАЙДЕР (Главная страница)
+    // ========================================
+    if (typeof Swiper !== 'undefined' && $('.hero-swiper').length) {
+        var heroSwiper = new Swiper('.hero-swiper', {
+            slidesPerView: 1,
+            spaceBetween: 0,
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            navigation: {
+                nextEl: '.hero-next',
+                prevEl: '.hero-prev',
+            },
+            effect: 'fade',
+            fadeEffect: {
+                crossFade: true
+            },
+            speed: 800,
+        });
+    }
+
+    // ========================================
     // ПЕРЕКЛЮЧЕНИЕ ТАБОВ В БОКОВОМ МЕНЮ
     // ========================================
     $('.sidebar-link').on('click', function(e) {
@@ -42,7 +66,7 @@ $(document).ready(function() {
     });
 
     // ========================================
-    // ГАЛЕРЕЯ SWIPER
+    // ГАЛЕРЕЯ SWIPER (О театре/история)
     // ========================================
     if (typeof Swiper !== 'undefined' && $('.gallery-swiper').length) {
         var gallerySwiper = new Swiper('.gallery-swiper', {
@@ -67,7 +91,7 @@ $(document).ready(function() {
     }
 
     // ========================================
-    // КАЛЕНДАРЬ SWIPER
+    // КАЛЕНДАРЬ SWIPER (Афиша)
     // ========================================
     if (typeof Swiper !== 'undefined' && $('.calendar-swiper').length) {
         var calendarSwiper = new Swiper('.calendar-swiper', {
@@ -96,7 +120,7 @@ $(document).ready(function() {
     });
 
     // ========================================
-    // РАСКРЫТИЕ FAQ
+    // РАСКРЫТИЕ FAQ (Зрителям/Вопросы и ответы)
     // ========================================
     window.toggleFaq = function(element) {
         var parent = $(element).closest('.faq-item');

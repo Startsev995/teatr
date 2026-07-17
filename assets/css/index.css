@@ -13,7 +13,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 120px;
     height: 59px;
 }
 
@@ -55,69 +54,6 @@
     cursor: pointer;
 }
 
-/* ----- НАВИГАЦИЯ ----- */
-.main-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 0 120px;
-    margin-top: 28px;
-}
-
-.main-nav .nav-left {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding-top: 10px;
-}
-
-.main-nav .nav-left .nav-item {
-    font-family: var(--font-body);
-    font-weight: 500;
-    font-size: 14px;
-    text-transform: uppercase;
-    line-height: 14px;
-    color: var(--color-text-default);
-    cursor: pointer;
-}
-
-.main-nav .nav-right {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding-top: 10px;
-}
-
-.main-nav .nav-right .nav-item {
-    font-family: var(--font-body);
-    font-weight: 500;
-    font-size: 14px;
-    text-transform: uppercase;
-    line-height: 14px;
-    color: var(--color-text-default);
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.main-nav .nav-center {
-    text-align: center;
-    max-width: 797px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 29px;
-}
-
-.main-nav .nav-center .theater-title {
-    font-family: var(--font-heading);
-    font-weight: 700;
-    font-size: 37px;
-    line-height: 37px;
-    color: #1D1D1D;
-}
-
 /* ----- ГЕРОЙ ----- */
 .hero-section {
     position: relative;
@@ -127,7 +63,18 @@
     overflow: hidden;
 }
 
-.hero-section .hero-bg {
+.hero-swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.hero-swiper .swiper-slide {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-swiper .swiper-slide .hero-bg {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -135,13 +82,14 @@
     object-fit: cover;
 }
 
-.hero-section .hero-overlay {
+.hero-swiper .swiper-slide .hero-overlay {
     position: absolute;
     inset: 0;
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.35) 100%);
+    z-index: 1;
 }
 
-.hero-section .hero-content {
+.hero-swiper .swiper-slide .hero-content {
     position: relative;
     z-index: 2;
     text-align: center;
@@ -156,25 +104,25 @@
     gap: 35px;
 }
 
-.hero-section .hero-content .hero-title-group {
+.hero-swiper .swiper-slide .hero-content .hero-title-group {
     display: flex;
     flex-direction: column;
     gap: 24px;
 }
 
-.hero-section .hero-content .hero-title-group .hero-title-inner {
+.hero-swiper .swiper-slide .hero-content .hero-title-group .hero-title-inner {
     display: flex;
     flex-direction: column;
     gap: 37px;
 }
 
-.hero-section .hero-content .hero-title-group .hero-title-inner .hero-text-group {
+.hero-swiper .swiper-slide .hero-content .hero-title-group .hero-title-inner .hero-text-group {
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
 
-.hero-section .hero-content .hero-title {
+.hero-swiper .swiper-slide .hero-content .hero-title {
     font-family: var(--font-heading);
     font-weight: 700;
     font-size: 52px;
@@ -182,7 +130,7 @@
     color: var(--color-white);
 }
 
-.hero-section .hero-content .hero-subtitle {
+.hero-swiper .swiper-slide .hero-content .hero-subtitle {
     font-family: var(--font-body);
     font-weight: 400;
     font-size: 24px;
@@ -190,14 +138,14 @@
     color: var(--color-white);
 }
 
-.hero-section .hero-content .hero-meta {
+.hero-swiper .swiper-slide .hero-content .hero-meta {
     display: flex;
     align-items: center;
     gap: 13px;
     justify-content: center;
 }
 
-.hero-section .hero-content .hero-meta .meta-item {
+.hero-swiper .swiper-slide .hero-content .hero-meta .meta-item {
     font-family: var(--font-body);
     font-weight: 500;
     font-size: 14px;
@@ -208,29 +156,12 @@
     border-right: 1px solid var(--color-border-light);
 }
 
-.hero-section .hero-content .hero-meta .meta-item:last-child {
+.hero-swiper .swiper-slide .hero-content .hero-meta .meta-item:last-child {
     border-right: none;
     padding-right: 0;
 }
 
-.hero-section .hero-content .hero-nav-arrows {
-    display: flex;
-    gap: 8px;
-    justify-content: center;
-}
-
-.hero-section .hero-content .hero-nav-arrows .arrow-btn {
-    padding: 10px 12px;
-    border: 1px solid var(--color-white);
-    border-radius: 4px;
-    background: transparent;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.hero-section .hero-content .hero-season {
+.hero-swiper .swiper-slide .hero-content .hero-season {
     position: absolute;
     bottom: 0;
     left: 50%;
@@ -244,6 +175,33 @@
     line-height: 20px;
     color: #181818;
     white-space: nowrap;
+}
+
+/* Стрелки навигации */
+.hero-nav-arrows {
+    position: absolute;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.hero-nav-arrows .arrow-btn {
+    padding: 10px 12px;
+    border: 1px solid var(--color-white);
+    border-radius: 4px;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.hero-nav-arrows .arrow-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
 }
 
 /* ----- АФИША ----- */
@@ -667,10 +625,20 @@
 .info-blocks {
     background: var(--color-primary);
     padding: 78px 0 50px;
+    position: relative;
 }
 
 .info-block {
     margin-bottom: 30px;
+}
+
+.info-blocks-decor {
+    width: 100%;
+    height: 40px;
+    background: url(../svg/decor-footer.svg);
+    position: absolute;
+    top: -38px;
+    left: 0;
 }
 
 .info-block-inner {
